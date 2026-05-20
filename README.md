@@ -2,6 +2,8 @@
 
 ## 起動方法
 
+基本的な機能を備えたOAuth 2.0のクライアント側APP の最小構成。検証や学習用です。
+
 ### AuthSample(React Router)
 
 pnpm -C apps/auth-app dev
